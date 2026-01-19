@@ -1,0 +1,16 @@
+name: Job Schedule
+
+on:
+  schedule:
+    # (minute, hour, date, month, weak)
+    - cron: "0 0 * * *"    # runs at 12:00 am
+
+job:
+  run-script:
+    runs-on: ubuntu latest
+
+    steps:
+      - name: Print message
+        run: echo "schedule workflow done"
+    
+    
